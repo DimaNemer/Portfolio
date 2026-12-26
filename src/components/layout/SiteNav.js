@@ -198,7 +198,7 @@ function SiteNavContent({ pathname }) {
           {/* Right actions */}
           <div className="flex shrink-0 items-center gap-3">
             <a
-              href="/resume/dima-nemer-resume.pdf"
+              href="/resume/DimaNemerCV.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="

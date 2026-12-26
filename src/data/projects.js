@@ -1,8 +1,113 @@
 
 const projects = [
   {
+  slug: "tracepoint",
+  number: "01",
+  title: "TracePoint",
+  category: "Endpoint Monitoring & Incident Management Platform",
+
+  shortDescription:
+    "A full-stack monitoring platform that automates endpoint health checks, tracks availability and performance, detects incidents, and delivers automated failure and recovery notifications.",
+
+  overview:
+    "TracePoint is a full-stack endpoint monitoring and incident management platform designed to help developers identify service failures without manually monitoring their websites and APIs. The platform combines scheduled HTTP health checks, response time tracking, uptime analytics, incident lifecycle management, and automated email notifications. Its architecture separates the web application, monitoring worker, and notification worker to support independent background processing, reliable notification delivery, and maintainable software.",
+
+  role: "Full-Stack Software Developer",
+  organization: "Personal Project",
+  team: "Independent Development",
+  status: "Deployed",
+  period: "Dec 2026",
+
+  stack: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Tailwind CSS",
+    "MongoDB",
+    "Mongoose",
+    "Auth.js",
+    "Vitest",
+    "Resend",
+    "Vercel",
+    "Railway",
+  ],
+
+  responsibilities: [
+    "Designed and developed a full-stack monitoring platform covering user authentication, monitor management, health checks, performance analytics, and incident management.",
+
+    "Implemented an independent background monitoring worker to execute scheduled HTTP requests, measure response times, and persist monitoring results in MongoDB.",
+
+    "Developed an automated incident lifecycle that confirms incidents after consecutive unhealthy checks and resolves them automatically following endpoint recovery.",
+
+    "Designed a persistent notification queue and an independent email delivery worker using atomic job claiming, claim leases, exponential backoff, and idempotency keys.",
+
+    "Implemented authentication, resource ownership checks, recipient verification, and server-side secret management.",
+
+    "Developed monitoring analytics that distinguish observed uptime from monitoring coverage to avoid treating missing monitoring data as confirmed endpoint failures.",
+
+    "Validated application functionality through 822 passing unit and integration tests, alongside TypeScript checks, linting, and production builds.",
+
+    "Deployed the web application to Vercel, background workers to Railway, and the database to MongoDB Atlas, and verified the complete incident detection and email notification workflow in production.",
+  ],
+
+  engineeringHighlights: [
+    {
+      title: "Independent Background Processing",
+      description:
+        "Separated the web application, monitoring worker, and notification worker into independently deployed components, allowing scheduled monitoring and email processing to continue without an active browser session.",
+    },
+    {
+      title: "Incident Lifecycle Management",
+      description:
+        "Designed an automated incident lifecycle based on consecutive unhealthy checks to reduce false-positive alerts, track failure timestamps, and detect endpoint recovery.",
+    },
+    {
+      title: "Reliable Notification Delivery",
+      description:
+        "Implemented a persistent notification queue with atomic job claiming, claim leases, exponential backoff, delivery deadlines, and idempotency keys to support failure recovery and reduce duplicate emails.",
+    },
+    {
+      title: "Security & Authorization",
+      description:
+        "Integrated authentication, resource-level authorization, verified notification recipients, and secure environment configuration to protect user accounts and monitoring operations.",
+    },
+    {
+      title: "Monitoring Analytics",
+      description:
+        "Implemented check-based uptime, response time tracking, and monitoring coverage metrics to provide meaningful visibility into endpoint availability and monitoring reliability.",
+    },
+    {
+      title: "Automated Testing",
+      description:
+        "Validated application behavior through 645 unit tests and 177 integration tests, covering business logic and database interactions, alongside production workflow testing.",
+    },
+    {
+      title: "Production Reliability",
+      description:
+        "Investigated database connectivity and email delivery failures using deployment logs, database records, and external provider diagnostics, and validated fixes through end-to-end production testing.",
+    },
+    {
+      title: "Deployment Architecture",
+      description:
+        "Deployed the Next.js application on Vercel, independent background workers on Railway, and persistent application data on MongoDB Atlas.",
+    },
+  ],
+
+  metrics: [
+    { value: "822", label: "Passing automated tests" },
+    { value: "2", label: "Background workers" },
+    { value: "2", label: "Failures to confirm incident" },
+  ],
+
+  links: {
+    github: "https://github.com/DimaNemer/TracePoint",
+    live: "https://trace-point-alpha.vercel.app/",
+  },
+},
+  {
     slug: "careerbrain",
-    number: "01",
+    number: "02",
     title: "Career Brain",
     category: "Full-Stack Career Intelligence Platform",
 
@@ -83,7 +188,7 @@ const projects = [
 
   {
     slug: "cybergame",
-    number: "02",
+    number: "03",
     title: "CyberGame",
     category: "Cybersecurity Learning Application",
 
@@ -166,7 +271,7 @@ const projects = [
 
   {
     slug: "htp-consultancy",
-    number: "03",
+    number: "04",
     title: "HTP Consultancy",
     category: "Production Business Website",
 

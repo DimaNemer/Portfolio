@@ -23,6 +23,13 @@ const background = [
     detail: "Cisco",
     period: null,
   },
+  {
+    number: "04",
+    label: "Certificate of Completion",
+    title: "Claude Code Live Crash Course",
+    detail: "TechTalks — Agentic Engineering",
+    period: "Nov 2026",
+  },
 ];
 
 export default function About() {
@@ -74,30 +81,31 @@ export default function About() {
             </h3>
 
             <div className="mt-7 max-w-xl space-y-5 text-sm leading-8 text-muted-foreground sm:text-base">
-              <p>
-                I am a full-stack developer based in
-                Lebanon, with a Bachelor degree in Computer
-                Science from Lebanese International University.
-                I work across web and mobile development,
-                building applications that connect thoughtful
-                interfaces with reliable backend systems.
-              </p>
+  <p>
+    I am a full-stack software developer based in Lebanon,
+    with a Bachelor&apos;s degree in Computer Science from
+    Lebanese International University. I build web
+    applications that connect thoughtful interfaces with
+    reliable, secure, and maintainable backend systems.
+  </p>
 
-              <p>
-                My experience includes developing production
-                websites, contributing to full-stack platforms,
-                and building mobile applications with a focus
-                on secure data access and maintainable
-                architecture.
-              </p>
+  <p>
+    My experience spans full-stack platforms, production
+    websites, collaborative development, and automated
+    monitoring systems. I enjoy working across the software
+    development lifecycle, from planning and architecture
+    to implementation, testing, and production deployment.
+  </p>
 
-              <p>
-                I enjoy understanding how systems work beyond
-                the interface, learning new technologies, and
-                collaborating with others to turn ideas into
-                functional software.
-              </p>
-            </div>
+  <p>
+    I am particularly interested in understanding how
+    systems behave beyond the interface, how they handle
+    failures, and how they can be improved over time.
+    I value continuous learning and collaboration, while
+    exploring modern engineering practices and AI-assisted
+    development to build better software.
+  </p>
+</div>
 
             {/* Resume */}
             <div className="mt-9">
@@ -122,7 +130,7 @@ export default function About() {
           {/* Education and development */}
           <div>
             <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent">
-              Background & Education
+              Education & Professional Development
             </p>
 
             <div className="mt-5 border-t border-border">
@@ -168,13 +176,13 @@ export default function About() {
 
               <div className="mt-4 flex flex-wrap gap-2">
                 {[
-                  "Full-Stack Development",
-                  "Software Development",
-                  "Frontend Development",
-                  "Backend Development",
-                  "Web Applications",
-                  "Mobile Development",
-                ].map((interest) => (
+  "Full-Stack Web Development",
+  "Backend Architecture",
+  "System Reliability",
+  "Application Security",
+  "Software Quality",
+  "Agentic Engineering",
+].map((interest) => (
                   <span
                     key={interest}
                     className="rounded-md border border-border bg-surface px-3 py-2 font-mono text-[11px] text-foreground"

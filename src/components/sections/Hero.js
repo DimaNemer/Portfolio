@@ -16,9 +16,7 @@ export default function Hero() {
           </h1>
 
          <p className="mt-6 max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg sm:leading-8">
-  I design and develop full-stack web and mobile applications with a
-  focus on clean architecture, reliable user experiences, and
-  security-conscious engineering.
+ I design and develop full-stack web applications with a focus on clean architecture, system reliability, security, and maintainability. From responsive interfaces to backend services, I build software with production requirements in mind.
 </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -69,9 +67,13 @@ export default function Hero() {
                   "React",
                   "Next.js",
                   "JavaScript",
-                  "React Native",
-                  "Expo",
+                  "Node.js",
+                  "PostgreSQL",
+                  "TypeScript",
+                  "MongoDB",
+                  "Express.js",
                   "Supabase",
+                  "Tailwind CSS",
                 ].map((s) => (
                   <span key={s}>
                     {s}

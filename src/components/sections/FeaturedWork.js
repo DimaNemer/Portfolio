@@ -26,13 +26,12 @@ export default function FeaturedWork() {
                 {" "}Built for real-world use.
               </span>
             </h2>
-
-            <p className="mt-5 max-w-2xl text-base leading-7 text-muted-foreground">
-              From full-stack platforms to mobile applications
-              and production websites, these projects reflect
-              my approach to building reliable, secure, and
-              maintainable software.
-            </p>
+<p className="mt-5 max-w-2xl text-base leading-7 text-muted-foreground">
+  From full-stack platforms and automated monitoring systems
+  to production applications, these projects reflect my
+  approach to building reliable, secure, and maintainable
+  software.
+</p>
           </div>
         </div>
 
@@ -152,9 +151,9 @@ export default function FeaturedWork() {
 
         {/* Section footer */}
         <div className="flex flex-wrap items-center justify-between gap-3 pt-6">
-          <p className="font-mono text-xs text-muted-foreground">
-            03 / Featured Projects
-          </p>
+         <p className="font-mono text-xs text-muted-foreground">
+  {String(projects.length).padStart(2, "0")} / Featured Projects
+</p>
 
           <a
             href="https://github.com/DimaNemer"

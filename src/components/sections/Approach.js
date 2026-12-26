@@ -4,31 +4,32 @@ const approachGroups = [
     number: "01",
     title: "Full-Stack Development",
     description:
-      "I approach software as a connected system, building responsive interfaces and integrating them with backend services, APIs, and databases to deliver complete web and mobile experiences.",
+      "I approach software as a connected system, building responsive interfaces and integrating them with backend services, APIs, and databases. I focus on reusable components, type safety, and maintainable application architecture.",
     skills: [
       "React",
       "Next.js",
-      "JavaScript",
       "TypeScript",
+      "JavaScript",
       "Node.js",
       "Express.js",
-      "React Native",
-      "Expo",
+      "Tailwind CSS",
+      "SSR",
     ],
   },
   {
     number: "02",
     title: "Backend & Data Architecture",
     description:
-      "I focus on organizing application data, defining access boundaries, and connecting backend functionality to the features users interact with every day.",
+      "I design backend services and data models with attention to consistency, access patterns, and separation of responsibilities. I focus on connecting business logic, APIs, and databases through maintainable architectures.",
     skills: [
-      "Supabase",
       "PostgreSQL",
-      "SQL",
+      "MongoDB",
+      "Supabase",
+      "Mongoose",
+      "Drizzle ORM",
       "REST APIs",
       "Database Design",
-      "Authentication",
-      "File Storage",
+      "Caching",
       "Realtime",
     ],
   },
@@ -36,35 +37,72 @@ const approachGroups = [
     number: "03",
     title: "Security by Design",
     description:
-      "Security is part of my development process. I work with authentication, authorization, database policies, secure file access, and dependency management to reduce application risks.",
+      "I integrate security throughout the development lifecycle, considering authentication, authorization, data protection, and input validation. I aim to reduce application risks rather than treating security as an afterthought.",
     skills: [
-      "Row Level Security",
+      "OAuth",
+      "Authentication",
       "Authorization",
+      "Row Level Security",
       "Input Validation",
       "Rate Limiting",
       "Secure File Access",
+      "Secret Management",
       "Dependency Security",
     ],
   },
   {
     number: "04",
+    title: "System Reliability & Automation",
+    description:
+      "I design software with failure scenarios in mind. Through background processing, automated monitoring, persistent job queues, and recovery mechanisms, I aim to build systems that remain reliable beyond the initial development stage.",
+    skills: [
+      "Background Workers",
+      "Asynchronous Processing",
+      "Scheduled Tasks",
+      "Persistent Job Queues",
+      "Incident Management",
+      "Exponential Backoff",
+      "Idempotency",
+      "Failure Recovery",
+      "Observability",
+    ],
+  },
+  {
+    number: "05",
+    title: "Testing & Software Quality",
+    description:
+      "I use automated testing, debugging, and structured validation to verify business logic and system behavior. I focus on identifying edge cases, preventing regressions, and validating application functionality in production.",
+    skills: [
+      "Vitest",
+      "Unit Testing",
+      "Integration Testing",
+      "API Testing",
+      "End-to-End Validation",
+      "Type Checking",
+      "Linting",
+      "Production Debugging",
+    ],
+  },
+  {
+    number: "06",
     title: "Delivery & Collaboration",
     description:
-      "I value maintainable code, clear communication, and structured workflows. From feature development and code reviews to deployment, I aim to make software easier to build, improve, and maintain.",
+      "I value structured development workflows, clear communication, and continuous improvement. From planning and implementation to code reviews and deployment, I focus on delivering maintainable software and collaborating effectively.",
     skills: [
       "Git",
       "GitHub",
-      "Pull Requests",
+      "Agile/Scrum",
       "Code Review",
+      "CI/CD",
+      "Docker",
+      "Vercel",
+      "Railway",
       "Jira",
       "Notion",
-      "Vercel",
-      "Docker",
-      "Postman",
+      "Claude Code",
     ],
   },
 ];
-
 export default function Approach() {
   return (
     <section
@@ -90,12 +128,12 @@ export default function Approach() {
               </span>
             </h2>
 
-            <p className="mt-5 max-w-2xl text-base leading-7 text-muted-foreground">
-              My work combines full-stack development, secure
-              architecture, and collaborative engineering
-              practices to build software that is functional,
-              reliable, and maintainable.
-            </p>
+          <p className="mt-5 max-w-2xl text-base leading-7 text-muted-foreground">
+  My approach combines full-stack development, secure
+  architecture, system reliability, automated testing,
+  and structured engineering practices to deliver
+  maintainable, production-ready software.
+</p>
           </div>
         </div>
 
